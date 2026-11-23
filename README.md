@@ -15,6 +15,11 @@ __Technické a provozní záležitosti__ v domě kontaktujte správce/domovníka
 ## Aktuality:
 
 
+### 2026-11-23: Ukončení sezónního svozu bioodpadu - poslední svoz v pátek 11.12.
+
+V prosinci končí svoz biodpadu. Nová sezóna svozu bioodpadu bude zahájena od 1. 3. 2027 (vždy jednou týdně v pátek).
+
+
 ### 2026-10-21: Porucha velkého výtahu
 
 Aktuálně nejezdí velký výtah, porucha je nahlášena, oprava by měla proběhnout okolo poledne. 
