@@ -14,6 +14,10 @@ __Technické a provozní záležitosti__ v domě kontaktujte správce/domovníka
 
 ## Aktuality:
 
+### 2026-12-03: Aktuálně neteče voda ve vyšších patrech
+
+Došlo k potížím v posilovací stanici (nejspíše únik vody přetlakovým ventilem). Z toho důvodu neteče voda ve vyšších patrech. Situaci urgentně řešíme.  
+
 
 ### 2026-11-23: Ukončení sezónního svozu bioodpadu - poslední svoz v pátek 11.12.
 
