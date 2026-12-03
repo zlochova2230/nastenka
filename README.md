@@ -14,6 +14,11 @@ __Technické a provozní záležitosti__ v domě kontaktujte správce/domovníka
 
 ## Aktuality:
 
+### 2026-12-03: Zatečené sklepy 101-111
+
+Majitelé / nájemnící - sklepní kóje vedle popelnicové místnosti (101-111) byly zatečené. Věci v kojích, pokud byly na zemi, budou mokré a proto je nutné si je co nejdříve zkontrolovat a zabezpečit. Vzhledem k nerovnosti podlahy může v kóji být i zbytek vody.
+
+
 ### 2026-12-03: Aktuálně neteče voda ve vyšších patrech
 
 Došlo k potížím v posilovací stanici (nejspíše únik vody přetlakovým ventilem). Z toho důvodu neteče voda ve vyšších patrech. Situaci urgentně řešíme.  
